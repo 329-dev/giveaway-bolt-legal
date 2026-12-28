@@ -160,10 +160,10 @@ The latest version will be published on this page with an updated date.
 
 For privacy questions, data access requests or deletion requests, contact
 
-**Data controller** — [Francesco Nasti]
+**Data controller** — Francesco Nasti
 
 **Developer** — 329-dev
 
 **Email** — [329-dev@libero.it]
 
-**Support server** — [https://discord.gg/sDd942nAy5]
+**Support server** — https://discord.gg/sDd942nAy5
